@@ -1,0 +1,10 @@
+LICENSE
+README.md
+setup.py
+realtime_source_code_analyzer.egg-info/PKG-INFO
+realtime_source_code_analyzer.egg-info/SOURCES.txt
+realtime_source_code_analyzer.egg-info/dependency_links.txt
+realtime_source_code_analyzer.egg-info/top_level.txt
+src/__init__.py
+src/helpers.py
+src/prompt.py

@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: realtime-source-code-analyzer
+Version: 0.1
+Author: Mahesh Thammatakk
+Author-email: tmaheshkdr@gmail.com
+License-File: LICENSE
+Dynamic: author
+Dynamic: author-email
+Dynamic: license-file
